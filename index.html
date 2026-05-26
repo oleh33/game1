@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2048</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="game-title">2048</div>
+    <div class="score-group">
+      <div class="score-box">
+        <div class="score-label">Рахунок</div>
+        <div class="score-value" id="score">0</div>
+      </div>
+      <div class="score-box">
+        <div class="score-label">Рекорд</div>
+        <div class="score-value" id="best">0</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <p class="tagline">Об'єднуй плитки,&nbsp;щоб отримати&nbsp;<strong>2048!</strong></p>
+    <button class="btn" id="newGameBtn">Нова гра</button>
+  </div>
+
+  <div class="moves-row">
+    <span class="moves-label">Ходів: <strong id="moves">0</strong></span>
+  </div>
+
+  <div class="board-wrap">
+    <div id="board"></div>
+    <div id="tile-layer"></div>
+
+    <div class="overlay" id="overlay-win">
+      <div class="overlay-title">Перемога!</div>
+      <div class="overlay-sub">Ти дістався 2048 🎉</div>
+      <button class="btn" id="continueBtn">Продовжити</button>
+      <button class="btn" id="restartWinBtn">Нова гра</button>
+    </div>
+
+    <div class="overlay" id="overlay-lose">
+      <div class="overlay-title">Гра завершена</div>
+      <div class="overlay-sub" id="final-score-label">Рахунок: 0</div>
+      <button class="btn" id="restartLoseBtn">Спробувати знову</button>
+    </div>
+  </div>
+
+  <p class="hint">
+    Керування: ← → ↑ ↓ або свайп пальцем<br>
+    Об'єднуй однакові числа — і доберись до плитки 2048!
+  </p>
+
+  <script src="script.js"></script>
+</body>
+</html>
